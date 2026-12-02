@@ -1,36 +1,77 @@
-@model Biblioteca.Models.Author
+@model Biblioteca.Models.AuthorDetailsViewModel
 
 @{
-    ViewData["Title"] = "Details";
+    ViewData["Title"] = "Detalii autor";
 }
 
-<h1>Details</h1>
+<h1>@Model.FullName</h1>
 
 <div>
-    <h4>Author</h4>
+    <h4>Detalii autor</h4>
     <hr />
     <dl class="row">
-        <dt class = "col-sm-2">
-            @Html.DisplayNameFor(model => model.FirstName)
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.FirstName)
+        <dt class="col-sm-3">Prenume</dt>
+        <dd class="col-sm-9">@Model.FirstName</dd>
+
+        <dt class="col-sm-3">Nume</dt>
+        <dd class="col-sm-9">@Model.LastName</dd>
+
+        <dt class="col-sm-3">Nume complet</dt>
+        <dd class="col-sm-9">@Model.FullName</dd>
+
+        <dt class="col-sm-3">Anul primei și al ultimei cărți</dt>
+        <dd class="col-sm-9">
+            @if (Model.FirstBookYear.HasValue)
+            {
+                <span>@Model.FirstBookYear – @Model.LastBookYear</span>
+            }
+            else
+            {
+                <span class="text-muted">Nicio carte în catalog</span>
+            }
         </dd>
-        <dt class = "col-sm-2">
-            @Html.DisplayNameFor(model => model.LastName)
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.LastName)
-        </dd>
-        <dt class = "col-sm-2">
-            Nume complet
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.FullName)
-        </dd>
+
+        <dt class="col-sm-3">Total comenzi</dt>
+        <dd class="col-sm-9">@Model.TotalOrders</dd>
     </dl>
 </div>
+
+<h4 class="mt-4">Cărțile autorului (@Model.Books.Count)</h4>
+
+@if (Model.Books.Any())
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Titlu</th>
+                <th>Gen</th>
+                <th>Preț</th>
+                <th>Comenzi</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+        @foreach (var book in Model.Books)
+        {
+            <tr>
+                <td>@book.Title</td>
+                <td>@book.GenreName</td>
+                <td>@book.Price.ToString("0.00") lei</td>
+                <td>@book.OrderCount</td>
+                <td>
+                    <a asp-controller="Books" asp-action="Details" asp-route-id="@book.ID">Detalii carte</a>
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+}
+else
+{
+    <p class="text-muted">Acest autor nu are încă cărți înregistrate.</p>
+}
+
 <div>
-    <a asp-action="Edit" asp-route-id="@Model?.ID">Edit</a> |
+    <a asp-action="Edit" asp-route-id="@Model.ID">Edit</a> |
     <a asp-action="Index">Back to List</a>
 </div>

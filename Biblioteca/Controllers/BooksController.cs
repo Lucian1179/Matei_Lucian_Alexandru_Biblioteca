@@ -36,6 +36,7 @@ namespace Biblioteca.Controllers
             ViewData["PriceSortParm"] = sortOrder == "price" ? "price_desc" : "price";
             ViewData["YearSortParm"] = sortOrder == "year" ? "year_desc" : "year";
             ViewData["OrdersSortParm"] = string.IsNullOrEmpty(sortOrder) ? "orders_asc" : "";
+            ViewData["AuthorSortParm"] = sortOrder == "author" ? "author_desc" : "author";
 
             if (searchString != null)
             {
@@ -78,6 +79,10 @@ namespace Biblioteca.Controllers
                 "year" => query.OrderBy(b => b.Year),
                 "year_desc" => query.OrderByDescending(b => b.Year),
                 "orders_asc" => query.OrderBy(b => b.Orders.Count()),
+                "author" => query.OrderBy(b => b.Author != null ? b.Author.LastName : "")
+                 .ThenBy(b => b.Author != null ? b.Author.FirstName : ""),
+                "author_desc" => query.OrderByDescending(b => b.Author != null ? b.Author.LastName : "")
+                      .ThenByDescending(b => b.Author != null ? b.Author.FirstName : ""),
                 _ => query.OrderByDescending(b => b.Orders.Count())
             };
 

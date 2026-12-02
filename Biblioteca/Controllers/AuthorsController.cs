@@ -33,14 +33,35 @@ namespace Biblioteca.Controllers
                 return NotFound();
             }
 
-            var author = await _context.Author
-                .FirstOrDefaultAsync(m => m.ID == id);
-            if (author == null)
+            var vm = await _context.Author
+                .Where(a => a.ID == id)
+                .Select(a => new AuthorDetailsViewModel
+                {
+                    ID = a.ID,
+                    FirstName = a.FirstName,
+                    LastName = a.LastName,
+                    FirstBookYear = a.Books.Select(b => (int?)b.Year).Min(),
+                    LastBookYear = a.Books.Select(b => (int?)b.Year).Max(),
+                    TotalOrders = a.Books.SelectMany(b => b.Orders).Count(),
+                    Books = a.Books
+                        .OrderBy(b => b.Title)
+                        .Select(b => new AuthorBookItem(
+                            b.ID,
+                            b.Title,
+                            b.Genre != null ? b.Genre.Name : "-",
+                            b.Price,
+                            b.Orders.Count()))
+                        .ToList()
+                })
+                .AsNoTracking()
+                .FirstOrDefaultAsync();
+
+            if (vm == null)
             {
                 return NotFound();
             }
 
-            return View(author);
+            return View(vm);
         }
 
         // GET: Authors/Create

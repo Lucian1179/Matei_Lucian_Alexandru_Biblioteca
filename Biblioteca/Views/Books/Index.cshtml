@@ -17,7 +17,7 @@
     </div>
     <div class="col-md-3">
         <select name="genreId" asp-items="@(ViewData["Genres"] as SelectList)" class="form-select">
-            <option value="">-- Toate genurile --</option>
+            <option value="">  Toate genurile  </option>
         </select>
     </div>
     <div class="col-auto">
@@ -35,7 +35,12 @@
                    asp-route-currentFilter="@ViewData["CurrentFilter"]"
                    asp-route-genreId="@ViewData["CurrentGenre"]">Titlu</a>
             </th>
-            <th>Autor</th>
+            <th>
+                <a asp-action="Index"
+                asp-route-sortOrder="@ViewData["AuthorSortParm"]"
+                asp-route-currentFilter="@ViewData["CurrentFilter"]"
+                asp-route-genreId="@ViewData["CurrentGenre"]">Autor</a>
+            </th>
             <th>Gen</th>
             <th>
                 <a asp-action="Index"
