@@ -1,27 +1,106 @@
-@model IEnumerable<Biblioteca.Models.BookRow>
+@model Biblioteca.Models.PaginatedList<Biblioteca.Models.BookRow>
 
 @{
     ViewData["Title"] = "Catalog";
 }
 
-<h1>Catalog</h1>
+<h1>Catalog cărți</h1>
 
-<table class="table">
+<p>
+    <a asp-action="Create" class="btn btn-primary">Adaugă carte</a>
+</p>
+
+<form asp-action="Index" method="get" class="row g-2 mb-3">
+    <div class="col-md-4">
+        <input type="text" name="searchString" value="@ViewData["CurrentFilter"]"
+               class="form-control" placeholder="Caută după titlu sau autor..." />
+    </div>
+    <div class="col-md-3">
+        <select name="genreId" asp-items="@(ViewData["Genres"] as SelectList)" class="form-select">
+            <option value="">-- Toate genurile --</option>
+        </select>
+    </div>
+    <div class="col-auto">
+        <button type="submit" class="btn btn-outline-primary">Filtrează</button>
+        <a asp-action="Index" class="btn btn-outline-secondary">Resetează</a>
+    </div>
+</form>
+
+<table class="table table-striped">
     <thead>
         <tr>
-            <th>Titlu</th>
+            <th>
+                <a asp-action="Index"
+                   asp-route-sortOrder="@ViewData["TitleSortParm"]"
+                   asp-route-currentFilter="@ViewData["CurrentFilter"]"
+                   asp-route-genreId="@ViewData["CurrentGenre"]">Titlu</a>
+            </th>
             <th>Autor</th>
-            <th>Comenzi</th>
+            <th>Gen</th>
+            <th>
+                <a asp-action="Index"
+                   asp-route-sortOrder="@ViewData["YearSortParm"]"
+                   asp-route-currentFilter="@ViewData["CurrentFilter"]"
+                   asp-route-genreId="@ViewData["CurrentGenre"]">An</a>
+            </th>
+            <th>
+                <a asp-action="Index"
+                   asp-route-sortOrder="@ViewData["PriceSortParm"]"
+                   asp-route-currentFilter="@ViewData["CurrentFilter"]"
+                   asp-route-genreId="@ViewData["CurrentGenre"]">Preț</a>
+            </th>
+            <th>
+                <a asp-action="Index"
+                   asp-route-sortOrder="@ViewData["OrdersSortParm"]"
+                   asp-route-currentFilter="@ViewData["CurrentFilter"]"
+                   asp-route-genreId="@ViewData["CurrentGenre"]">Comenzi</a>
+            </th>
+            <th>Recomandată</th>
+            <th></th>
         </tr>
     </thead>
     <tbody>
-    @foreach (var item in Model)
-    {
+@foreach (var item in Model)
+{
         <tr>
             <td>@item.Title</td>
-            <td>@item.Author</td>
-            <td>@item.Orders</td>
+            <td>@item.AuthorName</td>
+            <td>@item.GenreName</td>
+            <td>@item.Year</td>
+            <td>@item.Price.ToString("0.00") lei</td>
+            <td>@item.OrderCount</td>
+            <td>@(item.IsFeatured ? "Da" : "Nu")</td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.ID">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.ID">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.ID">Delete</a>
+            </td>
         </tr>
-    }
+}
     </tbody>
 </table>
+
+@{
+    var prevDisabled = !Model.HasPreviousPage ? "disabled" : "";
+    var nextDisabled = !Model.HasNextPage ? "disabled" : "";
+}
+
+<div class="d-flex align-items-center gap-2">
+    <a asp-action="Index"
+       asp-route-sortOrder="@ViewData["CurrentSort"]"
+       asp-route-pageNumber="@(Model.PageIndex - 1)"
+       asp-route-currentFilter="@ViewData["CurrentFilter"]"
+       asp-route-genreId="@ViewData["CurrentGenre"]"
+       class="btn btn-outline-secondary @prevDisabled">
+        &laquo; Anterior
+    </a>
+    <span>Pagina @Model.PageIndex din @Model.TotalPages</span>
+    <a asp-action="Index"
+       asp-route-sortOrder="@ViewData["CurrentSort"]"
+       asp-route-pageNumber="@(Model.PageIndex + 1)"
+       asp-route-currentFilter="@ViewData["CurrentFilter"]"
+       asp-route-genreId="@ViewData["CurrentGenre"]"
+       class="btn btn-outline-secondary @nextDisabled">
+        Următor &raquo;
+    </a>
+</div>

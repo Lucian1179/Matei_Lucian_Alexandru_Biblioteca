@@ -23,42 +23,76 @@ namespace Biblioteca.Controllers
         }
 
         // GET: Books
-        public async Task<IActionResult> Index()
+        public async Task<IActionResult> Index(
+            string? sortOrder,
+            string? currentFilter,
+            string? searchString,
+            int? genreId,
+            int? pageNumber)
         {
-            var sw = Stopwatch.StartNew();
+            ViewData["CurrentSort"] = sortOrder;
+            ViewData["TitleSortParm"] = sortOrder == "title" ? "title_desc" : "title";
+            ViewData["PriceSortParm"] = sortOrder == "price" ? "price_desc" : "price";
+            ViewData["YearSortParm"] = sortOrder == "year" ? "year_desc" : "year";
+            ViewData["OrdersSortParm"] = string.IsNullOrEmpty(sortOrder) ? "orders_asc" : "";
 
-            // ---------- A · fără Include ----------
-            //var books = await _context.Book.ToListAsync();
-            //var rows = books.Select(b => new BookRow(b.Title,
-                    //b.Author?.LastName ?? "(gol)", b.Orders.Count)).ToList();
+            if (searchString != null)
+            {
+                pageNumber = 1;
+            }
+            else
+            {
+                searchString = currentFilter;
+            }
 
-            // ---------- B · eager loading ----------
-            //var books = await _context.Book
-                //.Include(b => b.Author).Include(b => b.Orders)
-                //.ToListAsync();
-            //var rows = books.Select(b => new BookRow(b.Title,
-                //b.Author?.LastName ?? "(gol)", b.Orders.Count)).ToList();
+            ViewData["CurrentFilter"] = searchString;
+            ViewData["CurrentGenre"] = genreId;
+            ViewData["Genres"] = new SelectList(
+                await _context.Genre.OrderBy(g => g.Name).ToListAsync(),
+                "ID", "Name", genreId);
 
-            // ---------- C · încărcare explicită în buclă ----------
-            //var books = await _context.Book.ToListAsync();
-            //foreach (var b in books)
-            //{
-                //var e = _context.Entry(b);
-                //await e.Reference(x => x.Author).LoadAsync();
-                //await e.Collection(x => x.Orders).LoadAsync();
-            //}
-            //var rows = books.Select(b => new BookRow(b.Title,
-                //b.Author?.LastName ?? "(gol)", b.Orders.Count)).ToList();
+            IQueryable<Book> query = _context.Book;
 
-            // ---------- D · proiecție ----------
-            var rows = await _context.Book
-                .Select(b => new BookRow(b.Title,
-                    b.Author!.FirstName + " " + b.Author.LastName,
-                    b.Orders.Count))
-                .ToListAsync();
+            if (!string.IsNullOrWhiteSpace(searchString))
+            {
+                var term = searchString.Trim().ToLower();
+                query = query.Where(b =>
+                    b.Title.ToLower().Contains(term) ||
+                    (b.Author != null && (
+                        b.Author.FirstName.ToLower().Contains(term) ||
+                        b.Author.LastName.ToLower().Contains(term))));
+            }
 
-            _logger.LogInformation("Index: {Ms} ms", sw.ElapsedMilliseconds);
-            return View(rows);
+            if (genreId.HasValue)
+            {
+                query = query.Where(b => b.GenreID == genreId.Value);
+            }
+
+            query = sortOrder switch
+            {
+                "title" => query.OrderBy(b => b.Title),
+                "title_desc" => query.OrderByDescending(b => b.Title),
+                "price" => query.OrderBy(b => b.Price),
+                "price_desc" => query.OrderByDescending(b => b.Price),
+                "year" => query.OrderBy(b => b.Year),
+                "year_desc" => query.OrderByDescending(b => b.Year),
+                "orders_asc" => query.OrderBy(b => b.Orders.Count()),
+                _ => query.OrderByDescending(b => b.Orders.Count())
+            };
+
+            var projected = query.Select(b => new BookRow(
+                b.ID,
+                b.Title,
+                b.Author != null ? b.Author.FirstName + " " + b.Author.LastName : "(fără autor)",
+                b.Genre != null ? b.Genre.Name : "(fără gen)",
+                b.Year,
+                b.Price,
+                b.Orders.Count(),
+                b.IsFeatured));
+
+            int pageSize = 4;
+            var model = await PaginatedList<BookRow>.CreateAsync(projected, pageNumber ?? 1, pageSize);
+            return View(model);
         }
 
         // GET: Books/Details/5

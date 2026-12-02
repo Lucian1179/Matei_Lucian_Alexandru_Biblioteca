@@ -1,5 +1,14 @@
+:root {
+  --bs-primary: #B5728A;
+  --bs-primary-rgb: 181, 114, 138;
+  --bs-link-color: #B5728A;
+  --bs-link-hover-color: #9E5E75;
+}
+
 html {
   font-size: 14px;
+  position: relative;
+  min-height: 100%;
 }
 
 @media (min-width: 768px) {
@@ -8,17 +17,31 @@ html {
   }
 }
 
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
-}
-
 body {
   margin-bottom: 60px;
+}
+
+.btn-primary {
+  --bs-btn-bg: #B5728A;
+  --bs-btn-border-color: #B5728A;
+  --bs-btn-hover-bg: #9E5E75;
+  --bs-btn-hover-border-color: #9E5E75;
+  --bs-btn-active-bg: #8C5166;
+  --bs-btn-active-border-color: #8C5166;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #B5728A;
+  --bs-btn-border-color: #B46A72;
+  --bs-btn-hover-bg: #B5728A;
+  --bs-btn-hover-border-color: #B5728A;
+  --bs-btn-active-bg: #9E5E75;
+  --bs-btn-active-border-color: #9E5E75;
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-select:focus, .form-check-input:focus {
+  border-color: #D4A1B3;
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #B5728A;
 }
 
 .form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
@@ -28,4 +51,12 @@ body {
 
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
+}
+
+a {
+  color: #B5728A;
+}
+
+a:hover {
+  color: #9E5E75;
 }

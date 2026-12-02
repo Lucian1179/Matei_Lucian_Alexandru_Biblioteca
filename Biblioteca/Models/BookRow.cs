@@ -1,3 +1,12 @@
-namespace Biblioteca.Models;
-
-public record BookRow(string Title, string Author, int Orders);
+namespace Biblioteca.Models
+{
+    public record BookRow(
+        int ID,
+        string Title,
+        string AuthorName,
+        string GenreName,
+        int Year,
+        decimal Price,
+        int OrderCount,
+        bool IsFeatured);
+}
