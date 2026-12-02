@@ -80,9 +80,9 @@ namespace Biblioteca.Controllers
                 "year_desc" => query.OrderByDescending(b => b.Year),
                 "orders_asc" => query.OrderBy(b => b.Orders.Count()),
                 "author" => query.OrderBy(b => b.Author != null ? b.Author.LastName : "")
-                 .ThenBy(b => b.Author != null ? b.Author.FirstName : ""),
+                    .ThenBy(b => b.Author != null ? b.Author.FirstName : ""),
                 "author_desc" => query.OrderByDescending(b => b.Author != null ? b.Author.LastName : "")
-                      .ThenByDescending(b => b.Author != null ? b.Author.FirstName : ""),
+                    .ThenByDescending(b => b.Author != null ? b.Author.FirstName : ""),
                 _ => query.OrderByDescending(b => b.Orders.Count())
             };
 
