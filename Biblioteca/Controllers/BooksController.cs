@@ -84,8 +84,8 @@ namespace Biblioteca.Controllers
         // GET: Books/Create
         public IActionResult Create()
         {
-            ViewData["AuthorID"] = new SelectList(_context.Author, "ID", "ID");
-            ViewData["GenreID"] = new SelectList(_context.Genre, "ID", "ID");
+            ViewData["AuthorID"] = new SelectList(_context.Author.OrderBy(a => a.LastName), "ID", "FullName");
+            ViewData["GenreID"] = new SelectList(_context.Genre.OrderBy(g => g.Name), "ID", "Name");
             return View();
         }
 
@@ -102,8 +102,8 @@ namespace Biblioteca.Controllers
                 await _context.SaveChangesAsync();
                 return RedirectToAction(nameof(Index));
             }
-            ViewData["AuthorID"] = new SelectList(_context.Author, "ID", "ID", book.AuthorID);
-            ViewData["GenreID"] = new SelectList(_context.Genre, "ID", "ID", book.GenreID);
+            ViewData["AuthorID"] = new SelectList(_context.Author.OrderBy(a => a.LastName), "ID", "FullName", book.AuthorID);
+            ViewData["GenreID"] = new SelectList(_context.Genre.OrderBy(g => g.Name), "ID", "Name", book.GenreID);
             return View(book);
         }
 
@@ -113,8 +113,8 @@ namespace Biblioteca.Controllers
             if (id == null) return NotFound();
             var book = await _context.Book.FindAsync(id);
             if (book == null) return NotFound();
-            ViewData["AuthorID"] = new SelectList(_context.Author, "ID", "ID", book.AuthorID);
-            ViewData["GenreID"] = new SelectList(_context.Genre, "ID", "ID", book.GenreID);
+            ViewData["AuthorID"] = new SelectList(_context.Author.OrderBy(a => a.LastName), "ID", "FullName", book.AuthorID);
+            ViewData["GenreID"] = new SelectList(_context.Genre.OrderBy(g => g.Name), "ID", "Name", book.GenreID);
             return View(book);
         }
 
@@ -123,9 +123,15 @@ namespace Biblioteca.Controllers
         public async Task<IActionResult> Edit(int id, [Bind("ID,Title,Price,AuthorID,GenreID")] Book book)
         {
             if (id != book.ID) return NotFound();
-            _context.Update(book);
-            await _context.SaveChangesAsync();
-            return RedirectToAction(nameof(Index));
+            if (ModelState.IsValid)
+            {
+                _context.Update(book);
+                await _context.SaveChangesAsync();
+                return RedirectToAction(nameof(Index));
+            }
+            ViewData["AuthorID"] = new SelectList(_context.Author.OrderBy(a => a.LastName), "ID", "FullName", book.AuthorID);
+            ViewData["GenreID"] = new SelectList(_context.Genre.OrderBy(g => g.Name), "ID", "Name", book.GenreID);
+            return View(book);
         }
 
         // GET: Books/Delete/5
