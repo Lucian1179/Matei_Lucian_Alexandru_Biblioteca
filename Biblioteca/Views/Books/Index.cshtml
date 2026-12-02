@@ -94,7 +94,9 @@
        class="btn btn-outline-secondary @prevDisabled">
         &laquo; Anterior
     </a>
+
     <span>Pagina @Model.PageIndex din @Model.TotalPages</span>
+    
     <a asp-action="Index"
        asp-route-sortOrder="@ViewData["CurrentSort"]"
        asp-route-pageNumber="@(Model.PageIndex + 1)"
