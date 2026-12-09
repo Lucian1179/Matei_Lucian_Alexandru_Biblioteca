@@ -5,6 +5,9 @@ using Biblioteca.Api;
 using Scalar.AspNetCore;
 using Microsoft.Extensions.AI;
 using OllamaSharp;
+using Biblioteca.Services;
+using Biblioteca.Models;
+using Microsoft.Extensions.ML;
 
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddDbContext<LibraryContext>(options =>
@@ -18,8 +21,46 @@ builder.Services.AddOpenApi();
 IChatClient chat = new OllamaApiClient(new Uri("http://localhost:11434"), "llama3.2");
 builder.Services.AddChatClient(chat);
 
+
+builder.Services.AddScoped<RecommenderTrainer>();
+
+builder.Services
+    .AddPredictionEnginePool<BookRating, BookRatingPrediction>()
+    .FromFile(
+        modelName: "BookRecommender",
+        filePath: "MLModels/BookRecommender.zip",
+        watchForChanges: true);
+
+
+builder.Services
+    .AddPredictionEnginePool<BookText, GenrePrediction>()
+    .FromFile(
+        modelName: "GenreClassifier",
+        filePath: "MLModels/GenreClassifier.zip",
+        watchForChanges: true);
+
+builder.Services.AddGrpc();
+builder.Services.AddScoped<RecommendationService>();
+builder.Services.AddMcpServer()
+    .WithHttpTransport()
+    .WithToolsFromAssembly();
 var app = builder.Build();
+app.MapMcp("/mcp");
+app.MapGrpcService<RecommenderGrpcService>();
 app.MapLibraryApi();
+
+
+app.MapGet("/api/v2/readers/{id:int}/recommendations",
+    async (int id, int? top,
+        RecommendationService recs,
+        CancellationToken ct) =>
+{
+    var results = await recs.RecommendAsync(
+        id, top ?? 5, ct);
+
+    return TypedResults.Ok(results);
+})
+.WithTags("Recomandări");
 
 app.MapPost("/api/v2/books/{id:int}/pitch", async (int id, LibraryContext db, IChatClient ai) =>
 {
@@ -56,7 +97,7 @@ if (!app.Environment.IsDevelopment())
 }
 else
 {
-    
+
     app.MapOpenApi();
     app.MapScalarApiReference();
 }
