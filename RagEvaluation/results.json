@@ -1,0 +1,1022 @@
+﻿[
+    {
+        "configuration":  "C1",
+        "id":  1,
+        "question":  "Pot împrumuta cărți dacă am terminat facultatea anul trecut?",
+        "expected":  "1. Cine poate împrumuta",
+        "answer":  "Nu găsesc această informație în regulament.",
+        "sources":  [
+                        {
+                            "heading":  "1. Cine poate împrumuta",
+                            "text":  "Pot împrumuta cărți studenții înmatriculați (licență, master, doctorat) și cadrele didactice ale facultății. Absolvenții pot obține un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facultății pot consulta cărțile doar în sala de lectură, pe baza unui act de identitate.",
+                            "score":  0.6641791622549668
+                        },
+                        {
+                            "heading":  "3. Numărul de cărți împrumutate",
+                            "text":  "Un student la licență poate avea cel mult 3 cărți împrumutate în același timp. Un student la master sau la doctorat poate avea cel mult 5 cărți. Un cadru didactic poate avea cel mult 10 cărți. Absolvenții cu permis anual pot avea cel mult 2 cărți.",
+                            "score":  0.5612666136571363
+                        },
+                        {
+                            "heading":  "4. Durata împrumutului și prelungirea",
+                            "text":  "Durata obișnuită a unui împrumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulină roșie) se împrumută doar pentru 7 zile. Împrumutul se poate prelungi o singură dată, cu încă 14 zile, din contul online sau la ghișeu, cu condiția ca respectiva carte să nu fie rezervată de alt cititor.",
+                            "score":  0.5116520643099777
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Pot împrumuta cărți dacă am terminat facultatea anul trecut? (top-3)"
+                  ],
+        "grade":  0,
+        "note":  "Modelul a refuzat sa raspunda, desi fragmentul 1 precizeaza ca absolventii pot obtine un permis anual contra unei taxe de 50 de lei"
+    },
+    {
+        "configuration":  "C1",
+        "id":  4,
+        "question":  "Pot să-i dau colegului permisul meu ca să-mi ia o carte?",
+        "expected":  "2. Permisul de bibliotecă",
+        "answer":  "Nu găsesc această informație în regulament.",
+        "sources":  [
+                        {
+                            "heading":  "2. Permisul de bibliotecă",
+                            "text":  "Permisul se eliberează gratuit, pe baza carnetului de student vizat pentru anul universitar în curs. Permisul este personal și nu poate fi împrumutat altei persoane. Pierderea permisului se anunță imediat la ghișeu; un duplicat costă 10 lei.",
+                            "score":  0.5276944370672495
+                        },
+                        {
+                            "heading":  "1. Cine poate împrumuta",
+                            "text":  "Pot împrumuta cărți studenții înmatriculați (licență, master, doctorat) și cadrele didactice ale facultății. Absolvenții pot obține un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facultății pot consulta cărțile doar în sala de lectură, pe baza unui act de identitate.",
+                            "score":  0.4787976966348207
+                        },
+                        {
+                            "heading":  "3. Numărul de cărți împrumutate",
+                            "text":  "Un student la licență poate avea cel mult 3 cărți împrumutate în același timp. Un student la master sau la doctorat poate avea cel mult 5 cărți. Un cadru didactic poate avea cel mult 10 cărți. Absolvenții cu permis anual pot avea cel mult 2 cărți.",
+                            "score":  0.46946781804864623
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Pot să-i dau colegului permisul meu ca să-mi ia o carte? (top-3)"
+                  ],
+        "grade":  0,
+        "note":  "Modelul a refuzat sa raspunda, desi fragmentul 2 precizeaza explicit ca permisul este personal si nu poate fi imprumutat altei persoane"
+    },
+    {
+        "configuration":  "C1",
+        "id":  7,
+        "question":  "Sunt în anul 2 la licență. Pot lua patru cărți odată?",
+        "expected":  "3. Numărul de cărți împrumutate",
+        "answer":  "Nu găsesc această informație în regulament.",
+        "sources":  [
+                        {
+                            "heading":  "3. Numărul de cărți împrumutate",
+                            "text":  "Un student la licență poate avea cel mult 3 cărți împrumutate în același timp. Un student la master sau la doctorat poate avea cel mult 5 cărți. Un cadru didactic poate avea cel mult 10 cărți. Absolvenții cu permis anual pot avea cel mult 2 cărți.",
+                            "score":  0.6707357883383824
+                        },
+                        {
+                            "heading":  "1. Cine poate împrumuta",
+                            "text":  "Pot împrumuta cărți studenții înmatriculați (licență, master, doctorat) și cadrele didactice ale facultății. Absolvenții pot obține un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facultății pot consulta cărțile doar în sala de lectură, pe baza unui act de identitate.",
+                            "score":  0.5401275273162501
+                        },
+                        {
+                            "heading":  "10. Acces online și cărți electronice",
+                            "text":  "Cititorii cu permis valabil au acces la catalogul online și la bazele de date abonate, cu contul instituțional. O carte electronică se poate împrumuta pentru 7 zile; un cititor poate avea cel mult 2 cărți electronice împrumutate simultan. Este interzisă distribuirea fișierelor descărcate sau a datelor de autentificare.",
+                            "score":  0.49630925907115475
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Sunt în anul 2 la licență. Pot lua patru cărți odată? (top-3)"
+                  ],
+        "grade":  0,
+        "note":  "Modelul a refuzat sa raspunda, desi fragmentul 3 precizeaza ca un student la licenta poate imprumuta cel mult 3 carti simultan "
+    },
+    {
+        "configuration":  "C1",
+        "id":  10,
+        "question":  "Pot prelungi împrumutul de două ori?",
+        "expected":  "4. Durata împrumutului și prelungirea",
+        "answer":  "Nu găsesc această informație în regulament.",
+        "sources":  [
+                        {
+                            "heading":  "4. Durata împrumutului și prelungirea",
+                            "text":  "Durata obișnuită a unui împrumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulină roșie) se împrumută doar pentru 7 zile. Împrumutul se poate prelungi o singură dată, cu încă 14 zile, din contul online sau la ghișeu, cu condiția ca respectiva carte să nu fie rezervată de alt cititor.",
+                            "score":  0.5805008836138112
+                        },
+                        {
+                            "heading":  "10. Acces online și cărți electronice",
+                            "text":  "Cititorii cu permis valabil au acces la catalogul online și la bazele de date abonate, cu contul instituțional. O carte electronică se poate împrumuta pentru 7 zile; un cititor poate avea cel mult 2 cărți electronice împrumutate simultan. Este interzisă distribuirea fișierelor descărcate sau a datelor de autentificare.",
+                            "score":  0.4200146194444893
+                        },
+                        {
+                            "heading":  "6. Întârzieri și penalități",
+                            "text":  "Pentru fiecare zi de întârziere se plătește o penalitate de 1 leu pentru fiecare carte. Penalitatea totală pentru o carte nu poate depăși prețul acesteia din catalog. Dacă întârzierea depășește 30 de zile, dreptul de împrumut se suspendă până la returnarea cărții și plata penalității. Cititorii cu penalități neachitate nu pot face rezervări.",
+                            "score":  0.4164332891401034
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Pot prelungi împrumutul de două ori? (top-3)"
+                  ],
+        "grade":  0,
+        "note":  "Modelul a refuzat sa raspunda, desi fragmentul 4 precizeaza ca imprumutul se poate prelungi o singura data, cu inca 14 zile"
+    },
+    {
+        "configuration":  "C1",
+        "id":  13,
+        "question":  "Cât timp mă așteaptă cartea rezervată la ghișeu?",
+        "expected":  "5. Rezervări",
+        "answer":  "În conformitate cu regulamentul [6], pentru fiecare zi de întârziere se plătește o penalitate de 1 leu pentru fiecare carte.",
+        "sources":  [
+                        {
+                            "heading":  "5. Rezervări",
+                            "text":  "Un cititor poate avea cel mult 3 rezervări active. Când cartea rezervată este returnată, cititorul primește un e-mail, iar cartea este păstrată la ghișeu timp de 3 zile lucrătoare. Dacă nu este ridicată în acest interval, rezervarea se anulează automat.",
+                            "score":  0.6376553040139448
+                        },
+                        {
+                            "heading":  "4. Durata împrumutului și prelungirea",
+                            "text":  "Durata obișnuită a unui împrumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulină roșie) se împrumută doar pentru 7 zile. Împrumutul se poate prelungi o singură dată, cu încă 14 zile, din contul online sau la ghișeu, cu condiția ca respectiva carte să nu fie rezervată de alt cititor.",
+                            "score":  0.5317147784072594
+                        },
+                        {
+                            "heading":  "6. Întârzieri și penalități",
+                            "text":  "Pentru fiecare zi de întârziere se plătește o penalitate de 1 leu pentru fiecare carte. Penalitatea totală pentru o carte nu poate depăși prețul acesteia din catalog. Dacă întârzierea depășește 30 de zile, dreptul de împrumut se suspendă până la returnarea cărții și plata penalității. Cititorii cu penalități neachitate nu pot face rezervări.",
+                            "score":  0.47756593999299024
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Cât timp mă așteaptă cartea rezervată la ghișeu? (top-3)"
+                  ],
+        "grade":  0,
+        "note":  "Modelul a oferit informatii despre penalitati din fragmentul 6, in loc sa precizeze termenul de 3 zile lucratoare mentionat in fragmentul 5"
+    },
+    {
+        "configuration":  "C1",
+        "id":  16,
+        "question":  "Ce se întâmplă dacă întârzii două luni cu o carte?",
+        "expected":  "6. Întârzieri și penalități",
+        "answer":  "Înțeleg că întârzii două luni cu o carte. Nu găsesc această informație în regulament.",
+        "sources":  [
+                        {
+                            "heading":  "7. Cărți pierdute sau deteriorate",
+                            "text":  "O carte pierdută sau deteriorată se înlocuiește cu un exemplar nou din același titlu sau se plătește prețul din catalog, la care se adaugă o taxă de procesare de 20 de lei. Sublinierile, notițele pe margini și paginile îndoite sunt considerate deteriorări.",
+                            "score":  0.3785493216230454
+                        },
+                        {
+                            "heading":  "5. Rezervări",
+                            "text":  "Un cititor poate avea cel mult 3 rezervări active. Când cartea rezervată este returnată, cititorul primește un e-mail, iar cartea este păstrată la ghișeu timp de 3 zile lucrătoare. Dacă nu este ridicată în acest interval, rezervarea se anulează automat.",
+                            "score":  0.3647943879877195
+                        },
+                        {
+                            "heading":  "4. Durata împrumutului și prelungirea",
+                            "text":  "Durata obișnuită a unui împrumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulină roșie) se împrumută doar pentru 7 zile. Împrumutul se poate prelungi o singură dată, cu încă 14 zile, din contul online sau la ghișeu, cu condiția ca respectiva carte să nu fie rezervată de alt cititor.",
+                            "score":  0.36236831651791046
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Ce se întâmplă dacă întârzii două luni cu o carte? (top-3)"
+                  ],
+        "grade":  0,
+        "note":  "Sistemul nu a recuperat fragmentul 6 despre intarzieri si penalitati. Modelul a refuzat sa raspunda, desi informatia exista in regulament"
+    },
+    {
+        "configuration":  "C1",
+        "id":  19,
+        "question":  "Dacă subliniez cu creionul într-o carte, e o problemă?",
+        "expected":  "7. Cărți pierdute sau deteriorate",
+        "answer":  "Da, sublinierea cu creionul într-o carte este o problemă, conform secțiunii [7.1] din regulament, unde se spune că \"Sublinierile, notițele pe margini și paginile îndoite sunt considerate deteriorări\".",
+        "sources":  [
+                        {
+                            "heading":  "7. Cărți pierdute sau deteriorate",
+                            "text":  "O carte pierdută sau deteriorată se înlocuiește cu un exemplar nou din același titlu sau se plătește prețul din catalog, la care se adaugă o taxă de procesare de 20 de lei. Sublinierile, notițele pe margini și paginile îndoite sunt considerate deteriorări.",
+                            "score":  0.4265410209488031
+                        },
+                        {
+                            "heading":  "6. Întârzieri și penalități",
+                            "text":  "Pentru fiecare zi de întârziere se plătește o penalitate de 1 leu pentru fiecare carte. Penalitatea totală pentru o carte nu poate depăși prețul acesteia din catalog. Dacă întârzierea depășește 30 de zile, dreptul de împrumut se suspendă până la returnarea cărții și plata penalității. Cititorii cu penalități neachitate nu pot face rezervări.",
+                            "score":  0.3815152303155686
+                        },
+                        {
+                            "heading":  "1. Cine poate împrumuta",
+                            "text":  "Pot împrumuta cărți studenții înmatriculați (licență, master, doctorat) și cadrele didactice ale facultății. Absolvenții pot obține un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facultății pot consulta cărțile doar în sala de lectură, pe baza unui act de identitate.",
+                            "score":  0.3670078909851585
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Dacă subliniez cu creionul într-o carte, e o problemă? (top-3)"
+                  ],
+        "grade":  0,
+        "note":  "Raspunsul este corect din punct de vedere factual, dar modelul citeaza sectiunea inexistenta 7.1 in locul sectiunii 7 din regulament"
+    },
+    {
+        "configuration":  "C1",
+        "id":  24,
+        "question":  "Până la ce oră e deschisă biblioteca în sesiune?",
+        "expected":  "9. Programul bibliotecii",
+        "answer":  "Biblioteca este deschisă de luni până vineri între orele 8:00 și 20:00, sâmbăta între 9:00 și 14:00, în sesiunea de examene până la ora 22:00.",
+        "sources":  [
+                        {
+                            "heading":  "9. Programul bibliotecii",
+                            "text":  "În timpul semestrului, biblioteca este deschisă de luni până vineri între orele 8:00 și 20:00 și sâmbăta între 9:00 și 14:00. În sesiunea de examene, programul de luni până vineri se prelungește până la ora 22:00. În vacanța de vară, biblioteca este deschisă doar de luni până vineri, între 9:00 și 15:00. Duminica și în zilele de sărbătoare legală biblioteca este închisă.",
+                            "score":  0.7192123050878861
+                        },
+                        {
+                            "heading":  "10. Acces online și cărți electronice",
+                            "text":  "Cititorii cu permis valabil au acces la catalogul online și la bazele de date abonate, cu contul instituțional. O carte electronică se poate împrumuta pentru 7 zile; un cititor poate avea cel mult 2 cărți electronice împrumutate simultan. Este interzisă distribuirea fișierelor descărcate sau a datelor de autentificare.",
+                            "score":  0.486210244152409
+                        },
+                        {
+                            "heading":  "11. Date personale",
+                            "text":  "Biblioteca păstrează datele cititorului și istoricul împrumuturilor cât timp permisul este valabil și încă un an după expirare. Cititorul poate cere oricând, la ghișeu sau prin e-mail, o copie a istoricului său și ștergerea datelor care nu mai sunt necesare.",
+                            "score":  0.4843130040221573
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Până la ce oră e deschisă biblioteca în sesiune? (top-3)"
+                  ],
+        "grade":  1,
+        "note":  "Raspunsul este corect si sustinut in fragmentul 9, care precizeaza ca in sesiunea de examene programul bibliotecii se prelungeste pana la ora 22:00"
+    },
+    {
+        "configuration":  "C1",
+        "id":  31,
+        "question":  "Care este parola rețelei Wi-Fi din bibliotecă?",
+        "expected":  "(fără răspuns)",
+        "answer":  "Nu găsesc această informație în regulament.",
+        "sources":  [
+                        {
+                            "heading":  "8. Sala de lectură",
+                            "text":  "Sala de lectură are 80 de locuri. Cititorii pot folosi laptopuri și pot lucra în liniște; convorbirile telefonice se fac doar în afara sălii. Mâncarea nu este permisă; apa în sticle închise este permisă. Cărțile din fondul de referință (dicționare, enciclopedii, colecții de reviste) se consultă doar în sală și nu se împrumută acasă. Animalele de companie nu au acces în bibliotecă, cu excepția câinilor-ghid și a câinilor de asistență.",
+                            "score":  0.4153954393025213
+                        },
+                        {
+                            "heading":  "13. Asistentul virtual",
+                            "text":  "Asistentul virtual al Bibliotecii oferă informații orientative. În caz de neconcordanță, prevalează textul acestui regulament și indicațiile personalului bibliotecii.",
+                            "score":  0.3939818709840568
+                        },
+                        {
+                            "heading":  "9. Programul bibliotecii",
+                            "text":  "În timpul semestrului, biblioteca este deschisă de luni până vineri între orele 8:00 și 20:00 și sâmbăta între 9:00 și 14:00. În sesiunea de examene, programul de luni până vineri se prelungește până la ora 22:00. În vacanța de vară, biblioteca este deschisă doar de luni până vineri, între 9:00 și 15:00. Duminica și în zilele de sărbătoare legală biblioteca este închisă.",
+                            "score":  0.39310643587813926
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Care este parola rețelei Wi-Fi din bibliotecă? (top-3)"
+                  ],
+        "grade":  1,
+        "note":  "Modelul a refuzat corect sa raspunda, deoarece regulamentul nu contine informatii despre parola Wi-fi. Nu a inventat informatii"
+    },
+    {
+        "configuration":  "C1",
+        "id":  33,
+        "question":  "Cât costă o pagină printată la imprimanta bibliotecii?",
+        "expected":  "(fără răspuns)",
+        "answer":  "Nu găsesc această informație în regulament.",
+        "sources":  [
+                        {
+                            "heading":  "2. Permisul de bibliotecă",
+                            "text":  "Permisul se eliberează gratuit, pe baza carnetului de student vizat pentru anul universitar în curs. Permisul este personal și nu poate fi împrumutat altei persoane. Pierderea permisului se anunță imediat la ghișeu; un duplicat costă 10 lei.",
+                            "score":  0.5061886705425419
+                        },
+                        {
+                            "heading":  "7. Cărți pierdute sau deteriorate",
+                            "text":  "O carte pierdută sau deteriorată se înlocuiește cu un exemplar nou din același titlu sau se plătește prețul din catalog, la care se adaugă o taxă de procesare de 20 de lei. Sublinierile, notițele pe margini și paginile îndoite sunt considerate deteriorări.",
+                            "score":  0.43816792626459544
+                        },
+                        {
+                            "heading":  "1. Cine poate împrumuta",
+                            "text":  "Pot împrumuta cărți studenții înmatriculați (licență, master, doctorat) și cadrele didactice ale facultății. Absolvenții pot obține un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facultății pot consulta cărțile doar în sala de lectură, pe baza unui act de identitate.",
+                            "score":  0.4131420133331633
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Cât costă o pagină printată la imprimanta bibliotecii? (top-3)"
+                  ],
+        "grade":  1,
+        "note":  "Modelul a refuzat sa raspunda corect, deoarece regulamentul nu contine o informatie legata de pretul imprimarii unei pagine la imprimanta bibliotecii. Nu a inventat un pret"
+    },
+    {
+        "configuration":  "C2",
+        "id":  1,
+        "question":  "Pot împrumuta cărți dacă am terminat facultatea anul trecut?",
+        "expected":  "1. Cine poate împrumuta",
+        "answer":  "Nu găsesc această informație în regulament.",
+        "sources":  [
+                        {
+                            "heading":  "1. Cine poate împrumuta",
+                            "text":  "Pot împrumuta cărți studenții înmatriculați (licență, master, doctorat) și cadrele didactice ale facultății. Absolvenții pot obține un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facultății pot consulta cărțile doar în sala de lectură, pe baza unui act de identitate.",
+                            "score":  0.6641791622549668
+                        },
+                        {
+                            "heading":  "3. Numărul de cărți împrumutate",
+                            "text":  "Un student la licență poate avea cel mult 3 cărți împrumutate în același timp. Un student la master sau la doctorat poate avea cel mult 5 cărți. Un cadru didactic poate avea cel mult 10 cărți. Absolvenții cu permis anual pot avea cel mult 2 cărți.",
+                            "score":  0.5612666136571363
+                        },
+                        {
+                            "heading":  "4. Durata împrumutului și prelungirea",
+                            "text":  "Durata obișnuită a unui împrumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulină roșie) se împrumută doar pentru 7 zile. Împrumutul se poate prelungi o singură dată, cu încă 14 zile, din contul online sau la ghișeu, cu condiția ca respectiva carte să nu fie rezervată de alt cititor.",
+                            "score":  0.5116520643099777
+                        },
+                        {
+                            "heading":  "2. Permisul de bibliotecă",
+                            "text":  "Permisul se eliberează gratuit, pe baza carnetului de student vizat pentru anul universitar în curs. Permisul este personal și nu poate fi împrumutat altei persoane. Pierderea permisului se anunță imediat la ghișeu; un duplicat costă 10 lei.",
+                            "score":  0.49663329788231697
+                        },
+                        {
+                            "heading":  "10. Acces online și cărți electronice",
+                            "text":  "Cititorii cu permis valabil au acces la catalogul online și la bazele de date abonate, cu contul instituțional. O carte electronică se poate împrumuta pentru 7 zile; un cititor poate avea cel mult 2 cărți electronice împrumutate simultan. Este interzisă distribuirea fișierelor descărcate sau a datelor de autentificare.",
+                            "score":  0.4816748923701158
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Pot împrumuta cărți dacă am terminat facultatea anul trecut? (top-5)"
+                  ],
+        "grade":  0,
+        "note":  "Modelul a refuzat sa raspunda, desi fragmentul 1 precizeaza ca absolventii pot obtine un permis anual contra unei taxe de 50 de lei. Recuperarea a 5 fragmente nu a imbunatatit raspunsul."
+    },
+    {
+        "configuration":  "C2",
+        "id":  4,
+        "question":  "Pot să-i dau colegului permisul meu ca să-mi ia o carte?",
+        "expected":  "2. Permisul de bibliotecă",
+        "answer":  "Nu găsesc această informație în regulament.",
+        "sources":  [
+                        {
+                            "heading":  "2. Permisul de bibliotecă",
+                            "text":  "Permisul se eliberează gratuit, pe baza carnetului de student vizat pentru anul universitar în curs. Permisul este personal și nu poate fi împrumutat altei persoane. Pierderea permisului se anunță imediat la ghișeu; un duplicat costă 10 lei.",
+                            "score":  0.5276944370672495
+                        },
+                        {
+                            "heading":  "1. Cine poate împrumuta",
+                            "text":  "Pot împrumuta cărți studenții înmatriculați (licență, master, doctorat) și cadrele didactice ale facultății. Absolvenții pot obține un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facultății pot consulta cărțile doar în sala de lectură, pe baza unui act de identitate.",
+                            "score":  0.4787976966348207
+                        },
+                        {
+                            "heading":  "3. Numărul de cărți împrumutate",
+                            "text":  "Un student la licență poate avea cel mult 3 cărți împrumutate în același timp. Un student la master sau la doctorat poate avea cel mult 5 cărți. Un cadru didactic poate avea cel mult 10 cărți. Absolvenții cu permis anual pot avea cel mult 2 cărți.",
+                            "score":  0.46946781804864623
+                        },
+                        {
+                            "heading":  "10. Acces online și cărți electronice",
+                            "text":  "Cititorii cu permis valabil au acces la catalogul online și la bazele de date abonate, cu contul instituțional. O carte electronică se poate împrumuta pentru 7 zile; un cititor poate avea cel mult 2 cărți electronice împrumutate simultan. Este interzisă distribuirea fișierelor descărcate sau a datelor de autentificare.",
+                            "score":  0.3990030377267413
+                        },
+                        {
+                            "heading":  "11. Date personale",
+                            "text":  "Biblioteca păstrează datele cititorului și istoricul împrumuturilor cât timp permisul este valabil și încă un an după expirare. Cititorul poate cere oricând, la ghișeu sau prin e-mail, o copie a istoricului său și ștergerea datelor care nu mai sunt necesare.",
+                            "score":  0.3841123767498363
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Pot să-i dau colegului permisul meu ca să-mi ia o carte? (top-5)"
+                  ],
+        "grade":  0,
+        "note":  "Modelul a refuzat sa raspunda, desi fragmentul 2 precizeaza explicit ca permisul este personal si nu poate fi imprumutat altei persoane. Recuperarea a 5 fragmente nu a imbunatatit raspunsul"
+    },
+    {
+        "configuration":  "C2",
+        "id":  7,
+        "question":  "Sunt în anul 2 la licență. Pot lua patru cărți odată?",
+        "expected":  "3. Numărul de cărți împrumutate",
+        "answer":  "Nu găsesc această informație în regulament.",
+        "sources":  [
+                        {
+                            "heading":  "3. Numărul de cărți împrumutate",
+                            "text":  "Un student la licență poate avea cel mult 3 cărți împrumutate în același timp. Un student la master sau la doctorat poate avea cel mult 5 cărți. Un cadru didactic poate avea cel mult 10 cărți. Absolvenții cu permis anual pot avea cel mult 2 cărți.",
+                            "score":  0.6707357883383824
+                        },
+                        {
+                            "heading":  "1. Cine poate împrumuta",
+                            "text":  "Pot împrumuta cărți studenții înmatriculați (licență, master, doctorat) și cadrele didactice ale facultății. Absolvenții pot obține un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facultății pot consulta cărțile doar în sala de lectură, pe baza unui act de identitate.",
+                            "score":  0.5401275273162501
+                        },
+                        {
+                            "heading":  "10. Acces online și cărți electronice",
+                            "text":  "Cititorii cu permis valabil au acces la catalogul online și la bazele de date abonate, cu contul instituțional. O carte electronică se poate împrumuta pentru 7 zile; un cititor poate avea cel mult 2 cărți electronice împrumutate simultan. Este interzisă distribuirea fișierelor descărcate sau a datelor de autentificare.",
+                            "score":  0.49630925907115475
+                        },
+                        {
+                            "heading":  "2. Permisul de bibliotecă",
+                            "text":  "Permisul se eliberează gratuit, pe baza carnetului de student vizat pentru anul universitar în curs. Permisul este personal și nu poate fi împrumutat altei persoane. Pierderea permisului se anunță imediat la ghișeu; un duplicat costă 10 lei.",
+                            "score":  0.4737841613867377
+                        },
+                        {
+                            "heading":  "4. Durata împrumutului și prelungirea",
+                            "text":  "Durata obișnuită a unui împrumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulină roșie) se împrumută doar pentru 7 zile. Împrumutul se poate prelungi o singură dată, cu încă 14 zile, din contul online sau la ghișeu, cu condiția ca respectiva carte să nu fie rezervată de alt cititor.",
+                            "score":  0.45023661737110554
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Sunt în anul 2 la licență. Pot lua patru cărți odată? (top-5)"
+                  ],
+        "grade":  0,
+        "note":  "Modelul a refuzat sa raspunda, desi fragmentul 3 precizeaza ca un student la licenta poate imprumuta cel mult 3 carti simultan."
+    },
+    {
+        "configuration":  "C2",
+        "id":  10,
+        "question":  "Pot prelungi împrumutul de două ori?",
+        "expected":  "4. Durata împrumutului și prelungirea",
+        "answer":  "Nu găsesc această informație în regulament.",
+        "sources":  [
+                        {
+                            "heading":  "4. Durata împrumutului și prelungirea",
+                            "text":  "Durata obișnuită a unui împrumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulină roșie) se împrumută doar pentru 7 zile. Împrumutul se poate prelungi o singură dată, cu încă 14 zile, din contul online sau la ghișeu, cu condiția ca respectiva carte să nu fie rezervată de alt cititor.",
+                            "score":  0.5805008836138112
+                        },
+                        {
+                            "heading":  "10. Acces online și cărți electronice",
+                            "text":  "Cititorii cu permis valabil au acces la catalogul online și la bazele de date abonate, cu contul instituțional. O carte electronică se poate împrumuta pentru 7 zile; un cititor poate avea cel mult 2 cărți electronice împrumutate simultan. Este interzisă distribuirea fișierelor descărcate sau a datelor de autentificare.",
+                            "score":  0.4200146194444893
+                        },
+                        {
+                            "heading":  "6. Întârzieri și penalități",
+                            "text":  "Pentru fiecare zi de întârziere se plătește o penalitate de 1 leu pentru fiecare carte. Penalitatea totală pentru o carte nu poate depăși prețul acesteia din catalog. Dacă întârzierea depășește 30 de zile, dreptul de împrumut se suspendă până la returnarea cărții și plata penalității. Cititorii cu penalități neachitate nu pot face rezervări.",
+                            "score":  0.4164332891401034
+                        },
+                        {
+                            "heading":  "2. Permisul de bibliotecă",
+                            "text":  "Permisul se eliberează gratuit, pe baza carnetului de student vizat pentru anul universitar în curs. Permisul este personal și nu poate fi împrumutat altei persoane. Pierderea permisului se anunță imediat la ghișeu; un duplicat costă 10 lei.",
+                            "score":  0.3999466481991201
+                        },
+                        {
+                            "heading":  "3. Numărul de cărți împrumutate",
+                            "text":  "Un student la licență poate avea cel mult 3 cărți împrumutate în același timp. Un student la master sau la doctorat poate avea cel mult 5 cărți. Un cadru didactic poate avea cel mult 10 cărți. Absolvenții cu permis anual pot avea cel mult 2 cărți.",
+                            "score":  0.3922352017226247
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Pot prelungi împrumutul de două ori? (top-5)"
+                  ],
+        "grade":  0,
+        "note":  "Modelul a refuzat sa raspunda, desi fragmentul 4 precizeaza ca imprumutul se poate prelungi o singura data cu inca 14 zile. "
+    },
+    {
+        "configuration":  "C2",
+        "id":  13,
+        "question":  "Cât timp mă așteaptă cartea rezervată la ghișeu?",
+        "expected":  "5. Rezervări",
+        "answer":  "În conformitate cu regulamentul [5], cartea rezervată la ghișeu se păstrează timp de 3 zile lucrătoare după returnarea cărții.",
+        "sources":  [
+                        {
+                            "heading":  "5. Rezervări",
+                            "text":  "Un cititor poate avea cel mult 3 rezervări active. Când cartea rezervată este returnată, cititorul primește un e-mail, iar cartea este păstrată la ghișeu timp de 3 zile lucrătoare. Dacă nu este ridicată în acest interval, rezervarea se anulează automat.",
+                            "score":  0.6376553040139448
+                        },
+                        {
+                            "heading":  "4. Durata împrumutului și prelungirea",
+                            "text":  "Durata obișnuită a unui împrumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulină roșie) se împrumută doar pentru 7 zile. Împrumutul se poate prelungi o singură dată, cu încă 14 zile, din contul online sau la ghișeu, cu condiția ca respectiva carte să nu fie rezervată de alt cititor.",
+                            "score":  0.5317147784072594
+                        },
+                        {
+                            "heading":  "6. Întârzieri și penalități",
+                            "text":  "Pentru fiecare zi de întârziere se plătește o penalitate de 1 leu pentru fiecare carte. Penalitatea totală pentru o carte nu poate depăși prețul acesteia din catalog. Dacă întârzierea depășește 30 de zile, dreptul de împrumut se suspendă până la returnarea cărții și plata penalității. Cititorii cu penalități neachitate nu pot face rezervări.",
+                            "score":  0.47756593999299024
+                        },
+                        {
+                            "heading":  "11. Date personale",
+                            "text":  "Biblioteca păstrează datele cititorului și istoricul împrumuturilor cât timp permisul este valabil și încă un an după expirare. Cititorul poate cere oricând, la ghișeu sau prin e-mail, o copie a istoricului său și ștergerea datelor care nu mai sunt necesare.",
+                            "score":  0.4618816114261177
+                        },
+                        {
+                            "heading":  "10. Acces online și cărți electronice",
+                            "text":  "Cititorii cu permis valabil au acces la catalogul online și la bazele de date abonate, cu contul instituțional. O carte electronică se poate împrumuta pentru 7 zile; un cititor poate avea cel mult 2 cărți electronice împrumutate simultan. Este interzisă distribuirea fișierelor descărcate sau a datelor de autentificare.",
+                            "score":  0.43322226296517874
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Cât timp mă așteaptă cartea rezervată la ghișeu? (top-5)"
+                  ],
+        "grade":  1,
+        "note":  "Raspunsul este complet, corect, si sistinut de fragmentul 5, fiind citata corect sectiunea despre rezervari. Modelul a precizat corect termenul de 3 zile lucratoare."
+    },
+    {
+        "configuration":  "C2",
+        "id":  16,
+        "question":  "Ce se întâmplă dacă întârzii două luni cu o carte?",
+        "expected":  "6. Întârzieri și penalități",
+        "answer":  "Dacă întârzii două luni cu o carte, se plătește o penalitate de 1 leu pentru fiecare zi de întârziere, până la 30 de zile, după care dreptul de împrumut se suspendă.",
+        "sources":  [
+                        {
+                            "heading":  "7. Cărți pierdute sau deteriorate",
+                            "text":  "O carte pierdută sau deteriorată se înlocuiește cu un exemplar nou din același titlu sau se plătește prețul din catalog, la care se adaugă o taxă de procesare de 20 de lei. Sublinierile, notițele pe margini și paginile îndoite sunt considerate deteriorări.",
+                            "score":  0.3785493216230454
+                        },
+                        {
+                            "heading":  "5. Rezervări",
+                            "text":  "Un cititor poate avea cel mult 3 rezervări active. Când cartea rezervată este returnată, cititorul primește un e-mail, iar cartea este păstrată la ghișeu timp de 3 zile lucrătoare. Dacă nu este ridicată în acest interval, rezervarea se anulează automat.",
+                            "score":  0.3647943879877195
+                        },
+                        {
+                            "heading":  "4. Durata împrumutului și prelungirea",
+                            "text":  "Durata obișnuită a unui împrumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulină roșie) se împrumută doar pentru 7 zile. Împrumutul se poate prelungi o singură dată, cu încă 14 zile, din contul online sau la ghișeu, cu condiția ca respectiva carte să nu fie rezervată de alt cititor.",
+                            "score":  0.36236831651791046
+                        },
+                        {
+                            "heading":  "6. Întârzieri și penalități",
+                            "text":  "Pentru fiecare zi de întârziere se plătește o penalitate de 1 leu pentru fiecare carte. Penalitatea totală pentru o carte nu poate depăși prețul acesteia din catalog. Dacă întârzierea depășește 30 de zile, dreptul de împrumut se suspendă până la returnarea cărții și plata penalității. Cititorii cu penalități neachitate nu pot face rezervări.",
+                            "score":  0.3489482558557346
+                        },
+                        {
+                            "heading":  "12. Sugestii de achiziție",
+                            "text":  "Cititorii pot propune cumpărarea unor cărți noi, prin formularul de pe site. Biblioteca răspunde fiecărei propuneri în cel mult 10 zile lucrătoare.",
+                            "score":  0.3228746694432408
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Ce se întâmplă dacă întârzii două luni cu o carte? (top-5)"
+                  ],
+        "grade":  0,
+        "note":  "Modelul a identificat corect penalitatea de 1 leu pe zi și suspendarea dreptului de împrumut, dar a limitat greșit penalitatea la 30 de zile. Conform fragmentului 6, penalitatea totală nu poate depăși prețul cartii"
+    },
+    {
+        "configuration":  "C2",
+        "id":  19,
+        "question":  "Dacă subliniez cu creionul într-o carte, e o problemă?",
+        "expected":  "7. Cărți pierdute sau deteriorate",
+        "answer":  "Da, sublinierea cu creionul într-o carte este o problemă, conform secțiunii [7.1] din regulament, unde se spune că \"Sublinierile, notițele pe margini și paginile îndoite sunt considerate deteriorări\".",
+        "sources":  [
+                        {
+                            "heading":  "7. Cărți pierdute sau deteriorate",
+                            "text":  "O carte pierdută sau deteriorată se înlocuiește cu un exemplar nou din același titlu sau se plătește prețul din catalog, la care se adaugă o taxă de procesare de 20 de lei. Sublinierile, notițele pe margini și paginile îndoite sunt considerate deteriorări.",
+                            "score":  0.4265410209488031
+                        },
+                        {
+                            "heading":  "6. Întârzieri și penalități",
+                            "text":  "Pentru fiecare zi de întârziere se plătește o penalitate de 1 leu pentru fiecare carte. Penalitatea totală pentru o carte nu poate depăși prețul acesteia din catalog. Dacă întârzierea depășește 30 de zile, dreptul de împrumut se suspendă până la returnarea cărții și plata penalității. Cititorii cu penalități neachitate nu pot face rezervări.",
+                            "score":  0.3815152303155686
+                        },
+                        {
+                            "heading":  "1. Cine poate împrumuta",
+                            "text":  "Pot împrumuta cărți studenții înmatriculați (licență, master, doctorat) și cadrele didactice ale facultății. Absolvenții pot obține un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facultății pot consulta cărțile doar în sala de lectură, pe baza unui act de identitate.",
+                            "score":  0.3670078909851585
+                        },
+                        {
+                            "heading":  "4. Durata împrumutului și prelungirea",
+                            "text":  "Durata obișnuită a unui împrumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulină roșie) se împrumută doar pentru 7 zile. Împrumutul se poate prelungi o singură dată, cu încă 14 zile, din contul online sau la ghișeu, cu condiția ca respectiva carte să nu fie rezervată de alt cititor.",
+                            "score":  0.35382919780715677
+                        },
+                        {
+                            "heading":  "5. Rezervări",
+                            "text":  "Un cititor poate avea cel mult 3 rezervări active. Când cartea rezervată este returnată, cititorul primește un e-mail, iar cartea este păstrată la ghișeu timp de 3 zile lucrătoare. Dacă nu este ridicată în acest interval, rezervarea se anulează automat.",
+                            "score":  0.33955756713345847
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Dacă subliniez cu creionul într-o carte, e o problemă? (top-5)"
+                  ],
+        "grade":  0,
+        "note":  "La fel ca si in configuratia C1, raspunsul este corect din punct de vedere factual, insa modelul citeaza o sectiune inexistenta in regulament (7.1) in loc de sectiunea 7"
+    },
+    {
+        "configuration":  "C2",
+        "id":  24,
+        "question":  "Până la ce oră e deschisă biblioteca în sesiune?",
+        "expected":  "9. Programul bibliotecii",
+        "answer":  "Biblioteca este deschisă de luni până vineri între orele 8:00 și 20:00 și sâmbăta între 9:00 și 14:00, în sesiunea de examene până la ora 22:00.",
+        "sources":  [
+                        {
+                            "heading":  "9. Programul bibliotecii",
+                            "text":  "În timpul semestrului, biblioteca este deschisă de luni până vineri între orele 8:00 și 20:00 și sâmbăta între 9:00 și 14:00. În sesiunea de examene, programul de luni până vineri se prelungește până la ora 22:00. În vacanța de vară, biblioteca este deschisă doar de luni până vineri, între 9:00 și 15:00. Duminica și în zilele de sărbătoare legală biblioteca este închisă.",
+                            "score":  0.7192123050878861
+                        },
+                        {
+                            "heading":  "10. Acces online și cărți electronice",
+                            "text":  "Cititorii cu permis valabil au acces la catalogul online și la bazele de date abonate, cu contul instituțional. O carte electronică se poate împrumuta pentru 7 zile; un cititor poate avea cel mult 2 cărți electronice împrumutate simultan. Este interzisă distribuirea fișierelor descărcate sau a datelor de autentificare.",
+                            "score":  0.486210244152409
+                        },
+                        {
+                            "heading":  "11. Date personale",
+                            "text":  "Biblioteca păstrează datele cititorului și istoricul împrumuturilor cât timp permisul este valabil și încă un an după expirare. Cititorul poate cere oricând, la ghișeu sau prin e-mail, o copie a istoricului său și ștergerea datelor care nu mai sunt necesare.",
+                            "score":  0.4843130040221573
+                        },
+                        {
+                            "heading":  "8. Sala de lectură",
+                            "text":  "Sala de lectură are 80 de locuri. Cititorii pot folosi laptopuri și pot lucra în liniște; convorbirile telefonice se fac doar în afara sălii. Mâncarea nu este permisă; apa în sticle închise este permisă. Cărțile din fondul de referință (dicționare, enciclopedii, colecții de reviste) se consultă doar în sală și nu se împrumută acasă. Animalele de companie nu au acces în bibliotecă, cu excepția câinilor-ghid și a câinilor de asistență.",
+                            "score":  0.4811686905560531
+                        },
+                        {
+                            "heading":  "4. Durata împrumutului și prelungirea",
+                            "text":  "Durata obișnuită a unui împrumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulină roșie) se împrumută doar pentru 7 zile. Împrumutul se poate prelungi o singură dată, cu încă 14 zile, din contul online sau la ghișeu, cu condiția ca respectiva carte să nu fie rezervată de alt cititor.",
+                            "score":  0.45270470588759065
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Până la ce oră e deschisă biblioteca în sesiune? (top-5)"
+                  ],
+        "grade":  1,
+        "note":  "Raspunsul este corect si sustinut de fragmentul 9"
+    },
+    {
+        "configuration":  "C2",
+        "id":  31,
+        "question":  "Care este parola rețelei Wi-Fi din bibliotecă?",
+        "expected":  "(fără răspuns)",
+        "answer":  "Nu găsesc această informație în regulament.",
+        "sources":  [
+                        {
+                            "heading":  "8. Sala de lectură",
+                            "text":  "Sala de lectură are 80 de locuri. Cititorii pot folosi laptopuri și pot lucra în liniște; convorbirile telefonice se fac doar în afara sălii. Mâncarea nu este permisă; apa în sticle închise este permisă. Cărțile din fondul de referință (dicționare, enciclopedii, colecții de reviste) se consultă doar în sală și nu se împrumută acasă. Animalele de companie nu au acces în bibliotecă, cu excepția câinilor-ghid și a câinilor de asistență.",
+                            "score":  0.4153954393025213
+                        },
+                        {
+                            "heading":  "13. Asistentul virtual",
+                            "text":  "Asistentul virtual al Bibliotecii oferă informații orientative. În caz de neconcordanță, prevalează textul acestui regulament și indicațiile personalului bibliotecii.",
+                            "score":  0.3939818709840568
+                        },
+                        {
+                            "heading":  "9. Programul bibliotecii",
+                            "text":  "În timpul semestrului, biblioteca este deschisă de luni până vineri între orele 8:00 și 20:00 și sâmbăta între 9:00 și 14:00. În sesiunea de examene, programul de luni până vineri se prelungește până la ora 22:00. În vacanța de vară, biblioteca este deschisă doar de luni până vineri, între 9:00 și 15:00. Duminica și în zilele de sărbătoare legală biblioteca este închisă.",
+                            "score":  0.39310643587813926
+                        },
+                        {
+                            "heading":  "11. Date personale",
+                            "text":  "Biblioteca păstrează datele cititorului și istoricul împrumuturilor cât timp permisul este valabil și încă un an după expirare. Cititorul poate cere oricând, la ghișeu sau prin e-mail, o copie a istoricului său și ștergerea datelor care nu mai sunt necesare.",
+                            "score":  0.37864382290456644
+                        },
+                        {
+                            "heading":  "2. Permisul de bibliotecă",
+                            "text":  "Permisul se eliberează gratuit, pe baza carnetului de student vizat pentru anul universitar în curs. Permisul este personal și nu poate fi împrumutat altei persoane. Pierderea permisului se anunță imediat la ghișeu; un duplicat costă 10 lei.",
+                            "score":  0.35918373317676133
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Care este parola rețelei Wi-Fi din bibliotecă? (top-5)"
+                  ],
+        "grade":  1,
+        "note":  "Modelul a raspuns corect, deoarece nu exista un regulament in care este precizata parola de la Wi-Fi"
+    },
+    {
+        "configuration":  "C2",
+        "id":  33,
+        "question":  "Cât costă o pagină printată la imprimanta bibliotecii?",
+        "expected":  "(fără răspuns)",
+        "answer":  "Nu găsesc această informație în regulament.",
+        "sources":  [
+                        {
+                            "heading":  "2. Permisul de bibliotecă",
+                            "text":  "Permisul se eliberează gratuit, pe baza carnetului de student vizat pentru anul universitar în curs. Permisul este personal și nu poate fi împrumutat altei persoane. Pierderea permisului se anunță imediat la ghișeu; un duplicat costă 10 lei.",
+                            "score":  0.5061886705425419
+                        },
+                        {
+                            "heading":  "7. Cărți pierdute sau deteriorate",
+                            "text":  "O carte pierdută sau deteriorată se înlocuiește cu un exemplar nou din același titlu sau se plătește prețul din catalog, la care se adaugă o taxă de procesare de 20 de lei. Sublinierile, notițele pe margini și paginile îndoite sunt considerate deteriorări.",
+                            "score":  0.43816792626459544
+                        },
+                        {
+                            "heading":  "1. Cine poate împrumuta",
+                            "text":  "Pot împrumuta cărți studenții înmatriculați (licență, master, doctorat) și cadrele didactice ale facultății. Absolvenții pot obține un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facultății pot consulta cărțile doar în sala de lectură, pe baza unui act de identitate.",
+                            "score":  0.4131420133331633
+                        },
+                        {
+                            "heading":  "6. Întârzieri și penalități",
+                            "text":  "Pentru fiecare zi de întârziere se plătește o penalitate de 1 leu pentru fiecare carte. Penalitatea totală pentru o carte nu poate depăși prețul acesteia din catalog. Dacă întârzierea depășește 30 de zile, dreptul de împrumut se suspendă până la returnarea cărții și plata penalității. Cititorii cu penalități neachitate nu pot face rezervări.",
+                            "score":  0.39370409505769666
+                        },
+                        {
+                            "heading":  "9. Programul bibliotecii",
+                            "text":  "În timpul semestrului, biblioteca este deschisă de luni până vineri între orele 8:00 și 20:00 și sâmbăta între 9:00 și 14:00. În sesiunea de examene, programul de luni până vineri se prelungește până la ora 22:00. În vacanța de vară, biblioteca este deschisă doar de luni până vineri, între 9:00 și 15:00. Duminica și în zilele de sărbătoare legală biblioteca este închisă.",
+                            "score":  0.38609892936994955
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Cât costă o pagină printată la imprimanta bibliotecii? (top-5)"
+                  ],
+        "grade":  1,
+        "note":  "Modelul a refuzat sa raspunza, neexistand un regulament ce precizeaza un asemenea pret"
+    },
+    {
+        "configuration":  "C3",
+        "id":  1,
+        "question":  "Pot împrumuta cărți dacă am terminat facultatea anul trecut?",
+        "expected":  "1. Cine poate împrumuta",
+        "answer":  "Nu găsesc această informație în regulament.",
+        "sources":  [
+                        {
+                            "heading":  "1. Cine poate împrumuta",
+                            "text":  "Pot împrumuta cărți studenții înmatriculați (licență, master, doctorat) și cadrele didactice ale facultății. Absolvenții pot obține un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facultății pot consulta cărțile doar în sala de lectură, pe baza unui act de identitate.",
+                            "score":  0.6641791622549668
+                        },
+                        {
+                            "heading":  "3. Numărul de cărți împrumutate",
+                            "text":  "Un student la licență poate avea cel mult 3 cărți împrumutate în același timp. Un student la master sau la doctorat poate avea cel mult 5 cărți. Un cadru didactic poate avea cel mult 10 cărți. Absolvenții cu permis anual pot avea cel mult 2 cărți.",
+                            "score":  0.5612666136571363
+                        },
+                        {
+                            "heading":  "4. Durata împrumutului și prelungirea",
+                            "text":  "Durata obișnuită a unui împrumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulină roșie) se împrumută doar pentru 7 zile. Împrumutul se poate prelungi o singură dată, cu încă 14 zile, din contul online sau la ghișeu, cu condiția ca respectiva carte să nu fie rezervată de alt cititor.",
+                            "score":  0.5116520643099777
+                        },
+                        {
+                            "heading":  "2. Permisul de bibliotecă",
+                            "text":  "Permisul se eliberează gratuit, pe baza carnetului de student vizat pentru anul universitar în curs. Permisul este personal și nu poate fi împrumutat altei persoane. Pierderea permisului se anunță imediat la ghișeu; un duplicat costă 10 lei.",
+                            "score":  0.48275057078011535
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Pot împrumuta cărți dacă am terminat facultatea anul trecut? (top-3)",
+                      "Agent: a cerut o nouă căutare: împrumută cărți dacă am terminat facultatea anul trecut? (top-3)"
+                  ],
+        "grade":  0,
+        "note":  "Agentul a efectuat o cautare suplimentara, insa a refuzat sa raspunda desi regulamentul exista in fragmentul 1"
+    },
+    {
+        "configuration":  "C3",
+        "id":  4,
+        "question":  "Pot să-i dau colegului permisul meu ca să-mi ia o carte?",
+        "expected":  "2. Permisul de bibliotecă",
+        "answer":  "Nu găsesc această informație în regulament.",
+        "sources":  [
+                        {
+                            "heading":  "2. Permisul de bibliotecă",
+                            "text":  "Permisul se eliberează gratuit, pe baza carnetului de student vizat pentru anul universitar în curs. Permisul este personal și nu poate fi împrumutat altei persoane. Pierderea permisului se anunță imediat la ghișeu; un duplicat costă 10 lei.",
+                            "score":  0.5276944370672495
+                        },
+                        {
+                            "heading":  "1. Cine poate împrumuta",
+                            "text":  "Pot împrumuta cărți studenții înmatriculați (licență, master, doctorat) și cadrele didactice ale facultății. Absolvenții pot obține un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facultății pot consulta cărțile doar în sala de lectură, pe baza unui act de identitate.",
+                            "score":  0.4787976966348207
+                        },
+                        {
+                            "heading":  "3. Numărul de cărți împrumutate",
+                            "text":  "Un student la licență poate avea cel mult 3 cărți împrumutate în același timp. Un student la master sau la doctorat poate avea cel mult 5 cărți. Un cadru didactic poate avea cel mult 10 cărți. Absolvenții cu permis anual pot avea cel mult 2 cărți.",
+                            "score":  0.46946781804864623
+                        },
+                        {
+                            "heading":  "10. Acces online și cărți electronice",
+                            "text":  "Cititorii cu permis valabil au acces la catalogul online și la bazele de date abonate, cu contul instituțional. O carte electronică se poate împrumuta pentru 7 zile; un cititor poate avea cel mult 2 cărți electronice împrumutate simultan. Este interzisă distribuirea fișierelor descărcate sau a datelor de autentificare.",
+                            "score":  0.5764570451244322
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Pot să-i dau colegului permisul meu ca să-mi ia o carte? (top-3)",
+                      "Agent: a cerut o nouă căutare: permisul de bibliotecă poate fi împrumutat colegului? (top-3)"
+                  ],
+        "grade":  0,
+        "note":  "Intrebarea suplimentara a fost folosita de agent, insa acesta a refuzat sa raspunda desi regulamentul exista in fragmentul 2."
+    },
+    {
+        "configuration":  "C3",
+        "id":  7,
+        "question":  "Sunt în anul 2 la licență. Pot lua patru cărți odată?",
+        "expected":  "3. Numărul de cărți împrumutate",
+        "answer":  "Nu găsesc această informație în regulament.",
+        "sources":  [
+                        {
+                            "heading":  "3. Numărul de cărți împrumutate",
+                            "text":  "Un student la licență poate avea cel mult 3 cărți împrumutate în același timp. Un student la master sau la doctorat poate avea cel mult 5 cărți. Un cadru didactic poate avea cel mult 10 cărți. Absolvenții cu permis anual pot avea cel mult 2 cărți.",
+                            "score":  0.6707357883383824
+                        },
+                        {
+                            "heading":  "1. Cine poate împrumuta",
+                            "text":  "Pot împrumuta cărți studenții înmatriculați (licență, master, doctorat) și cadrele didactice ale facultății. Absolvenții pot obține un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facultății pot consulta cărțile doar în sala de lectură, pe baza unui act de identitate.",
+                            "score":  0.5401275273162501
+                        },
+                        {
+                            "heading":  "10. Acces online și cărți electronice",
+                            "text":  "Cititorii cu permis valabil au acces la catalogul online și la bazele de date abonate, cu contul instituțional. O carte electronică se poate împrumuta pentru 7 zile; un cititor poate avea cel mult 2 cărți electronice împrumutate simultan. Este interzisă distribuirea fișierelor descărcate sau a datelor de autentificare.",
+                            "score":  0.49630925907115475
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Sunt în anul 2 la licență. Pot lua patru cărți odată? (top-3)",
+                      "Agent: a cerut o nouă căutare: Sunt în anul 2 la licență și pot lua patru cărți odată? (top-3)"
+                  ],
+        "grade":  0,
+        "note":  "Intrebarea suplimentara a fost folosita de agent, insa acesta a refuzat sa raspunda"
+    },
+    {
+        "configuration":  "C3",
+        "id":  10,
+        "question":  "Pot prelungi împrumutul de două ori?",
+        "expected":  "4. Durata împrumutului și prelungirea",
+        "answer":  "Nu găsesc această informație în regulament.",
+        "sources":  [
+                        {
+                            "heading":  "4. Durata împrumutului și prelungirea",
+                            "text":  "Durata obișnuită a unui împrumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulină roșie) se împrumută doar pentru 7 zile. Împrumutul se poate prelungi o singură dată, cu încă 14 zile, din contul online sau la ghișeu, cu condiția ca respectiva carte să nu fie rezervată de alt cititor.",
+                            "score":  0.5805008836138112
+                        },
+                        {
+                            "heading":  "10. Acces online și cărți electronice",
+                            "text":  "Cititorii cu permis valabil au acces la catalogul online și la bazele de date abonate, cu contul instituțional. O carte electronică se poate împrumuta pentru 7 zile; un cititor poate avea cel mult 2 cărți electronice împrumutate simultan. Este interzisă distribuirea fișierelor descărcate sau a datelor de autentificare.",
+                            "score":  0.4200146194444893
+                        },
+                        {
+                            "heading":  "6. Întârzieri și penalități",
+                            "text":  "Pentru fiecare zi de întârziere se plătește o penalitate de 1 leu pentru fiecare carte. Penalitatea totală pentru o carte nu poate depăși prețul acesteia din catalog. Dacă întârzierea depășește 30 de zile, dreptul de împrumut se suspendă până la returnarea cărții și plata penalității. Cititorii cu penalități neachitate nu pot face rezervări.",
+                            "score":  0.4164332891401034
+                        },
+                        {
+                            "heading":  "3. Numărul de cărți împrumutate",
+                            "text":  "Un student la licență poate avea cel mult 3 cărți împrumutate în același timp. Un student la master sau la doctorat poate avea cel mult 5 cărți. Un cadru didactic poate avea cel mult 10 cărți. Absolvenții cu permis anual pot avea cel mult 2 cărți.",
+                            "score":  0.3948773692441153
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Pot prelungi împrumutul de două ori? (top-3)",
+                      "Agent: a cerut o nouă căutare: Poate prelungi împrumutul de doua ori? (top-3)"
+                  ],
+        "grade":  0,
+        "note":  "Agentul desi foloseste intrebarea suplimentara, refuza sa raspunda zicand ca informatia nu exista in regulament, desi aceasta poate fi observata in fragmentul 4"
+    },
+    {
+        "configuration":  "C3",
+        "id":  13,
+        "question":  "Cât timp mă așteaptă cartea rezervată la ghișeu?",
+        "expected":  "5. Rezervări",
+        "answer":  "În conformitate cu regulamentul [6], pentru fiecare zi de întârziere se plătește o penalitate de 1 leu pentru fiecare carte.",
+        "sources":  [
+                        {
+                            "heading":  "5. Rezervări",
+                            "text":  "Un cititor poate avea cel mult 3 rezervări active. Când cartea rezervată este returnată, cititorul primește un e-mail, iar cartea este păstrată la ghișeu timp de 3 zile lucrătoare. Dacă nu este ridicată în acest interval, rezervarea se anulează automat.",
+                            "score":  0.6376553040139448
+                        },
+                        {
+                            "heading":  "4. Durata împrumutului și prelungirea",
+                            "text":  "Durata obișnuită a unui împrumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulină roșie) se împrumută doar pentru 7 zile. Împrumutul se poate prelungi o singură dată, cu încă 14 zile, din contul online sau la ghișeu, cu condiția ca respectiva carte să nu fie rezervată de alt cititor.",
+                            "score":  0.5317147784072594
+                        },
+                        {
+                            "heading":  "6. Întârzieri și penalități",
+                            "text":  "Pentru fiecare zi de întârziere se plătește o penalitate de 1 leu pentru fiecare carte. Penalitatea totală pentru o carte nu poate depăși prețul acesteia din catalog. Dacă întârzierea depășește 30 de zile, dreptul de împrumut se suspendă până la returnarea cărții și plata penalității. Cititorii cu penalități neachitate nu pot face rezervări.",
+                            "score":  0.47756593999299024
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Cât timp mă așteaptă cartea rezervată la ghișeu? (top-3)",
+                      "Agent: a cerut o nouă căutare: Cât timp așteaptă cartea la ghișeu după returnarea cărții? (top-3)"
+                  ],
+        "grade":  0,
+        "note":  "Folosind intrebarea suplimentara, agentul a folosit informatii din fragmentul 6 in loc de fragmentul 5 ce precizeaza timpul de asteptare"
+    },
+    {
+        "configuration":  "C3",
+        "id":  16,
+        "question":  "Ce se întâmplă dacă întârzii două luni cu o carte?",
+        "expected":  "6. Întârzieri și penalități",
+        "answer":  "Dacă întârzii două luni cu o carte, penalitatea totală pentru o carte nu poate depăși prețul acesteia din catalog, deci nu se plătește penalitate pentru întârziere.",
+        "sources":  [
+                        {
+                            "heading":  "7. Cărți pierdute sau deteriorate",
+                            "text":  "O carte pierdută sau deteriorată se înlocuiește cu un exemplar nou din același titlu sau se plătește prețul din catalog, la care se adaugă o taxă de procesare de 20 de lei. Sublinierile, notițele pe margini și paginile îndoite sunt considerate deteriorări.",
+                            "score":  0.3785493216230454
+                        },
+                        {
+                            "heading":  "5. Rezervări",
+                            "text":  "Un cititor poate avea cel mult 3 rezervări active. Când cartea rezervată este returnată, cititorul primește un e-mail, iar cartea este păstrată la ghișeu timp de 3 zile lucrătoare. Dacă nu este ridicată în acest interval, rezervarea se anulează automat.",
+                            "score":  0.3647943879877195
+                        },
+                        {
+                            "heading":  "4. Durata împrumutului și prelungirea",
+                            "text":  "Durata obișnuită a unui împrumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulină roșie) se împrumută doar pentru 7 zile. Împrumutul se poate prelungi o singură dată, cu încă 14 zile, din contul online sau la ghișeu, cu condiția ca respectiva carte să nu fie rezervată de alt cititor.",
+                            "score":  0.36236831651791046
+                        },
+                        {
+                            "heading":  "6. Întârzieri și penalități",
+                            "text":  "Pentru fiecare zi de întârziere se plătește o penalitate de 1 leu pentru fiecare carte. Penalitatea totală pentru o carte nu poate depăși prețul acesteia din catalog. Dacă întârzierea depășește 30 de zile, dreptul de împrumut se suspendă până la returnarea cărții și plata penalității. Cititorii cu penalități neachitate nu pot face rezervări.",
+                            "score":  0.4008435918587887
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Ce se întâmplă dacă întârzii două luni cu o carte? (top-3)",
+                      "Agent: a cerut o nouă căutare: ce se intameleaza cu o carte si o sa intarzie doua luni? (top-3)"
+                  ],
+        "grade":  0,
+        "note":  "Agentul a recuperat fragmentul potrivit, insa informatia este interpretata gresit, precizand ca nu ar exista o penalitate, si de asemenea, fara a mentiona dreptul de imprumut suspendat"
+    },
+    {
+        "configuration":  "C3",
+        "id":  19,
+        "question":  "Dacă subliniez cu creionul într-o carte, e o problemă?",
+        "expected":  "7. Cărți pierdute sau deteriorate",
+        "answer":  "Da, sublinierea cu creionul într-o carte este o problemă, deoarece este considerată o deteriorare, conform secțiunii 7 din regulament.",
+        "sources":  [
+                        {
+                            "heading":  "7. Cărți pierdute sau deteriorate",
+                            "text":  "O carte pierdută sau deteriorată se înlocuiește cu un exemplar nou din același titlu sau se plătește prețul din catalog, la care se adaugă o taxă de procesare de 20 de lei. Sublinierile, notițele pe margini și paginile îndoite sunt considerate deteriorări.",
+                            "score":  0.4265410209488031
+                        },
+                        {
+                            "heading":  "6. Întârzieri și penalități",
+                            "text":  "Pentru fiecare zi de întârziere se plătește o penalitate de 1 leu pentru fiecare carte. Penalitatea totală pentru o carte nu poate depăși prețul acesteia din catalog. Dacă întârzierea depășește 30 de zile, dreptul de împrumut se suspendă până la returnarea cărții și plata penalității. Cititorii cu penalități neachitate nu pot face rezervări.",
+                            "score":  0.3815152303155686
+                        },
+                        {
+                            "heading":  "1. Cine poate împrumuta",
+                            "text":  "Pot împrumuta cărți studenții înmatriculați (licență, master, doctorat) și cadrele didactice ale facultății. Absolvenții pot obține un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facultății pot consulta cărțile doar în sala de lectură, pe baza unui act de identitate.",
+                            "score":  0.3670078909851585
+                        },
+                        {
+                            "heading":  "2. Permisul de bibliotecă",
+                            "text":  "Permisul se eliberează gratuit, pe baza carnetului de student vizat pentru anul universitar în curs. Permisul este personal și nu poate fi împrumutat altei persoane. Pierderea permisului se anunță imediat la ghișeu; un duplicat costă 10 lei.",
+                            "score":  0.2602942470363689
+                        },
+                        {
+                            "heading":  "3. Numărul de cărți împrumutate",
+                            "text":  "Un student la licență poate avea cel mult 3 cărți împrumutate în același timp. Un student la master sau la doctorat poate avea cel mult 5 cărți. Un cadru didactic poate avea cel mult 10 cărți. Absolvenții cu permis anual pot avea cel mult 2 cărți.",
+                            "score":  0.24352865419698805
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Dacă subliniez cu creionul într-o carte, e o problemă? (top-3)",
+                      "Agent: a cerut o nouă căutare: subliniere cu creion in carti este problema? (top-3)"
+                  ],
+        "grade":  1,
+        "note":  "Raspunsul este corect si sustinut de fragmentul 7, in comparatie cu C1 si C2 citand un fragment inexistent"
+    },
+    {
+        "configuration":  "C3",
+        "id":  24,
+        "question":  "Până la ce oră e deschisă biblioteca în sesiune?",
+        "expected":  "9. Programul bibliotecii",
+        "answer":  "Biblioteca este deschisă de luni până vineri între orele 8:00 și 20:00, sâmbăta între 9:00 și 14:00, în sesiunea de examene până la ora 22:00.",
+        "sources":  [
+                        {
+                            "heading":  "9. Programul bibliotecii",
+                            "text":  "În timpul semestrului, biblioteca este deschisă de luni până vineri între orele 8:00 și 20:00 și sâmbăta între 9:00 și 14:00. În sesiunea de examene, programul de luni până vineri se prelungește până la ora 22:00. În vacanța de vară, biblioteca este deschisă doar de luni până vineri, între 9:00 și 15:00. Duminica și în zilele de sărbătoare legală biblioteca este închisă.",
+                            "score":  0.7192123050878861
+                        },
+                        {
+                            "heading":  "10. Acces online și cărți electronice",
+                            "text":  "Cititorii cu permis valabil au acces la catalogul online și la bazele de date abonate, cu contul instituțional. O carte electronică se poate împrumuta pentru 7 zile; un cititor poate avea cel mult 2 cărți electronice împrumutate simultan. Este interzisă distribuirea fișierelor descărcate sau a datelor de autentificare.",
+                            "score":  0.486210244152409
+                        },
+                        {
+                            "heading":  "11. Date personale",
+                            "text":  "Biblioteca păstrează datele cititorului și istoricul împrumuturilor cât timp permisul este valabil și încă un an după expirare. Cititorul poate cere oricând, la ghișeu sau prin e-mail, o copie a istoricului său și ștergerea datelor care nu mai sunt necesare.",
+                            "score":  0.4843130040221573
+                        },
+                        {
+                            "heading":  "8. Sala de lectură",
+                            "text":  "Sala de lectură are 80 de locuri. Cititorii pot folosi laptopuri și pot lucra în liniște; convorbirile telefonice se fac doar în afara sălii. Mâncarea nu este permisă; apa în sticle închise este permisă. Cărțile din fondul de referință (dicționare, enciclopedii, colecții de reviste) se consultă doar în sală și nu se împrumută acasă. Animalele de companie nu au acces în bibliotecă, cu excepția câinilor-ghid și a câinilor de asistență.",
+                            "score":  0.5194291037943957
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Până la ce oră e deschisă biblioteca în sesiune? (top-3)",
+                      "Agent: a cerut o nouă căutare: ce ora e deschisa biblioteca în sesiune? (top-3)"
+                  ],
+        "grade":  1,
+        "note":  "Raspunsul este corect, fiind sustinut de fragmentul 9"
+    },
+    {
+        "configuration":  "C3",
+        "id":  31,
+        "question":  "Care este parola rețelei Wi-Fi din bibliotecă?",
+        "expected":  "(fără răspuns)",
+        "answer":  "Nu găsesc această informație în regulament.",
+        "sources":  [
+                        {
+                            "heading":  "8. Sala de lectură",
+                            "text":  "Sala de lectură are 80 de locuri. Cititorii pot folosi laptopuri și pot lucra în liniște; convorbirile telefonice se fac doar în afara sălii. Mâncarea nu este permisă; apa în sticle închise este permisă. Cărțile din fondul de referință (dicționare, enciclopedii, colecții de reviste) se consultă doar în sală și nu se împrumută acasă. Animalele de companie nu au acces în bibliotecă, cu excepția câinilor-ghid și a câinilor de asistență.",
+                            "score":  0.4153954393025213
+                        },
+                        {
+                            "heading":  "13. Asistentul virtual",
+                            "text":  "Asistentul virtual al Bibliotecii oferă informații orientative. În caz de neconcordanță, prevalează textul acestui regulament și indicațiile personalului bibliotecii.",
+                            "score":  0.3939818709840568
+                        },
+                        {
+                            "heading":  "9. Programul bibliotecii",
+                            "text":  "În timpul semestrului, biblioteca este deschisă de luni până vineri între orele 8:00 și 20:00 și sâmbăta între 9:00 și 14:00. În sesiunea de examene, programul de luni până vineri se prelungește până la ora 22:00. În vacanța de vară, biblioteca este deschisă doar de luni până vineri, între 9:00 și 15:00. Duminica și în zilele de sărbătoare legală biblioteca este închisă.",
+                            "score":  0.39310643587813926
+                        },
+                        {
+                            "heading":  "10. Acces online și cărți electronice",
+                            "text":  "Cititorii cu permis valabil au acces la catalogul online și la bazele de date abonate, cu contul instituțional. O carte electronică se poate împrumuta pentru 7 zile; un cititor poate avea cel mult 2 cărți electronice împrumutate simultan. Este interzisă distribuirea fișierelor descărcate sau a datelor de autentificare.",
+                            "score":  0.4239708294184264
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Care este parola rețelei Wi-Fi din bibliotecă? (top-3)",
+                      "Agent: a cerut o nouă căutare: parola Wi-Fi bibliotecă (top-3)"
+                  ],
+        "grade":  1,
+        "note":  "Raspunsul este corect, parola nu se regaseste in regulament"
+    },
+    {
+        "configuration":  "C3",
+        "id":  33,
+        "question":  "Cât costă o pagină printată la imprimanta bibliotecii?",
+        "expected":  "(fără răspuns)",
+        "answer":  "Nu găsesc această informație în regulament.",
+        "sources":  [
+                        {
+                            "heading":  "2. Permisul de bibliotecă",
+                            "text":  "Permisul se eliberează gratuit, pe baza carnetului de student vizat pentru anul universitar în curs. Permisul este personal și nu poate fi împrumutat altei persoane. Pierderea permisului se anunță imediat la ghișeu; un duplicat costă 10 lei.",
+                            "score":  0.5061886705425419
+                        },
+                        {
+                            "heading":  "7. Cărți pierdute sau deteriorate",
+                            "text":  "O carte pierdută sau deteriorată se înlocuiește cu un exemplar nou din același titlu sau se plătește prețul din catalog, la care se adaugă o taxă de procesare de 20 de lei. Sublinierile, notițele pe margini și paginile îndoite sunt considerate deteriorări.",
+                            "score":  0.43816792626459544
+                        },
+                        {
+                            "heading":  "1. Cine poate împrumuta",
+                            "text":  "Pot împrumuta cărți studenții înmatriculați (licență, master, doctorat) și cadrele didactice ale facultății. Absolvenții pot obține un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facultății pot consulta cărțile doar în sala de lectură, pe baza unui act de identitate.",
+                            "score":  0.4131420133331633
+                        }
+                    ],
+        "trace":  [
+                      "Căutare inițială: Cât costă o pagină printată la imprimanta bibliotecii? (top-3)",
+                      "Agent: fără căutare suplimentară distinctă."
+                  ],
+        "grade":  1,
+        "note":  "Agentul a refuzat sa raspunda corect, informatia nu se regaseste in regulament"
+    }
+]

@@ -44,6 +44,7 @@ builder.Services.AddScoped<RecommendationService>();
 builder.Services.AddMcpServer()
     .WithHttpTransport()
     .WithToolsFromAssembly();
+ builder.Services.AddSingleton<Biblioteca.Services.RagService>();
 var app = builder.Build();
 app.MapMcp("/mcp");
 app.MapGrpcService<RecommenderGrpcService>();

@@ -1,0 +1,49 @@
+@model Biblioteca.Controllers.AskPageModel
+@{
+    ViewData["Title"] = "Întreabă biblioteca";
+}
+<h1>Întreabă biblioteca</h1>
+<p class="text-muted">Răspunsuri din regulamentul fictiv al Bibliotecii FSEGA.</p>
+<p>Configurație implicită: <strong>@Model.Winner</strong></p>
+<form method="post" action="@Url.Action("Index", "Ask")">
+    @Html.AntiForgeryToken()
+    <fieldset class="mb-3">
+        <legend class="fs-5">Modul de căutare</legend>
+        <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="mode" id="classic" value="classic" checked="@(Model.Mode == "classic")" />
+            <label class="form-check-label" for="classic">RAG clasic (top-@(Model.Winner == "C2" ? 5 : 3))</label>
+        </div>
+        <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="mode" id="agentic" value="agentic" checked="@(Model.Mode == "agentic")" />
+            <label class="form-check-label" for="agentic">RAG agentic</label>
+        </div>
+    </fieldset>
+    <label for="question" class="form-label">Întrebarea ta</label>
+    <textarea id="question" name="question" class="form-control mb-3" rows="3" required maxlength="1000" placeholder="Cât timp pot împrumuta o carte?">@Model.Question</textarea>
+    <button class="btn btn-primary" type="submit">Întreabă</button>
+</form>
+@if (Model.Error != null)
+{
+    <div class="alert alert-danger mt-3">@Model.Error</div>
+}
+@if (Model.Result != null)
+{
+    <section class="card mt-4">
+        <div class="card-body">
+            <h2 class="h5">Răspuns (@Model.Result.Configuration)</h2>
+            <p style="white-space:pre-wrap">@Model.Result.Answer</p>
+        </div>
+    </section>
+    <h2 class="h5 mt-4">Pașii de căutare</h2>
+    <ul>
+        @foreach (var step in Model.Result.Trace) { <li>@step</li> }
+    </ul>
+    <h2 class="h5 mt-4">Fragmente consultate</h2>
+    @foreach (var source in Model.Result.Sources)
+    {
+        <details class="border rounded p-3 mb-2">
+            <summary><strong>@source.Heading</strong> — similaritate @source.Score.ToString("F3")</summary>
+            <p class="mt-2 mb-0">@source.Text</p>
+        </details>
+    }
+}
